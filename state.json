@@ -31,8 +31,8 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_trading_card_game_tcg___mega_evolution__ascended_her": {
-      "name": "Pokemon Trading Card Game TCG - Mega Evolution: Ascended Heroes 10-Card Booster Pack (English)",
+    "amazon_pokemon_tcg_30th_celebration_booster_bundle": {
+      "name": "Pokemon TCG 30th Celebration Booster Bundle",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -45,15 +45,22 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_50__official_pokemon_cards_collection_with_5_foils_in_any_co": {
-      "name": "50+ Official Pokemon Cards Collection with 5 Foils in Any Combination and at Least 1 Rarity, GX, EX, FA, Tag Team, Or Secret Rare",
+    "amazon_pokemon_tcg_mega_evolutions_6_delta_reign_elite_trainer_box": {
+      "name": "Pokemon TCG Mega Evolutions 6 Delta Reign Elite Trainer Box",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_30th_celebration_booster_bundle": {
-      "name": "Pokemon TCG 30th Celebration Booster Bundle",
+    "amazon_pokemon_tcg_mega_evolutions_5_pitch_black_elite_trainer_box": {
+      "name": "Pokemon TCG Mega Evolutions 5 Pitch Black Elite Trainer Box",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon_trading_card_game_tcg___mega_evolution__ascended_her": {
+      "name": "Pokemon Trading Card Game TCG - Mega Evolution: Ascended Heroes 10-Card Booster Pack (English)",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -66,29 +73,15 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_mega_evolutions_6_delta_reign_boosters": {
-      "name": "Pokemon TCG Mega Evolutions 6 Delta Reign Boosters",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
-    "amazon_101_pokemon_cards_bundle_with_1_guaranteed_ex_card___english": {
-      "name": "101 Pokemon Cards Bundle with 1 Guaranteed EX Card - English Edition - Authentic TCG Set - Rare Holo Foil Trading Cards from Pok\u00e9mon Booster - Great Children and Collectors",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
-    "amazon_pokemon_tcg_mega_evolutions_6_delta_reign_elite_trainer_box": {
-      "name": "Pokemon TCG Mega Evolutions 6 Delta Reign Elite Trainer Box",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
     "amazon_pokemon__100_assorted_card_bundle___with_foils_and_5_ultra_r": {
       "name": "Pokemon: 100 Assorted Card Bundle - with Foils and 5 Ultra Rare (V, GX, EX) Variety - Official Pokemon TCG Deck Box Included",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_50__official_pokemon_cards_collection_with_5_foils_in_any_co": {
+      "name": "50+ Official Pokemon Cards Collection with 5 Foils in Any Combination and at Least 1 Rarity, GX, EX, FA, Tag Team, Or Secret Rare",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -101,15 +94,15 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_mega_evolutions_3_perfect_order_elite_trainer_bo": {
-      "name": "Pokemon TCG Mega Evolutions 3 Perfect Order Elite Trainer Box",
+    "amazon_pokemon_card_game_mega_high_class_pack_mega_dreamex_box": {
+      "name": "Pokemon Card Game MEGA High Class Pack MEGA Dreamex Box",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_card_game_mega_high_class_pack_mega_dreamex_box": {
-      "name": "Pokemon Card Game MEGA High Class Pack MEGA Dreamex Box",
+    "amazon_101_pokemon_cards_bundle_with_1_guaranteed_ex_card___english": {
+      "name": "101 Pokemon Cards Bundle with 1 Guaranteed EX Card - English Edition - Authentic TCG Set - Rare Holo Foil Trading Cards from Pok\u00e9mon Booster - Great Children and Collectors",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -122,8 +115,8 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_limited_edition_tcg__random_cards_from_every_series_": {
-      "name": "Pokemon Limited Edition TCG: Random Cards from Every Series, 100 Cards in Each Lot",
+    "amazon_pokemon_tcg_mega_evolutions_3_perfect_order_elite_trainer_bo": {
+      "name": "Pokemon TCG Mega Evolutions 3 Perfect Order Elite Trainer Box",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -136,15 +129,15 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_mega_evolutions_4_elite_trainer_box": {
-      "name": "Pokemon TCG Mega Evolutions 4 Elite Trainer Box",
+    "amazon_pokemon_limited_edition_tcg__random_cards_from_every_series_": {
+      "name": "Pokemon Limited Edition TCG: Random Cards from Every Series, 100 Cards in Each Lot",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_mega_evolutions_5_pitch_black_elite_trainer_box": {
-      "name": "Pokemon TCG Mega Evolutions 5 Pitch Black Elite Trainer Box",
+    "amazon_pokemon_tcg_mega_evolutions_4_elite_trainer_box": {
+      "name": "Pokemon TCG Mega Evolutions 4 Elite Trainer Box",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -159,7 +152,7 @@
     },
     "amazon_5_pokemon_ultra_rare_card_lot___v__gx__ex__assorted_variety_": {
       "name": "5 Pokemon Ultra Rare Card Lot - V, Gx, ex, Assorted Variety - No Duplicates",
-      "price": "17.",
+      "price": "18.",
       "url": "",
       "in_stock": true,
       "is_preorder": false
@@ -173,20 +166,6 @@
     },
     "amazon_pokemon_tcg__mega_evolution___pitch_black_sleeved_booster_pa": {
       "name": "Pokemon TCG: Mega Evolution - Pitch Black Sleeved Booster Pack",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
-    "amazon_pokemon_tcg_mega_evolutions_6_delta_reign_three_packs": {
-      "name": "Pokemon TCG Mega Evolutions 6 Delta Reign Three Packs",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
-    "amazon_pokemon___portfolio_9pkt_mega_evolutions_6__12__launching_no": {
-      "name": "Pokemon - Portfolio 9PKT Mega Evolutions 6 (12) Launching November",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -206,15 +185,15 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg__random_cards_from_every_series__100_cards_in_ea": {
-      "name": "Pokemon TCG: Random Cards from Every Series, 100 Cards in Each Lot Plus 7 Bonus Free Foil Cards",
+    "amazon_pokemon_tcg__scarlet___violet_prismatic_evolutions_booster_p": {
+      "name": "Pokemon TCG: Scarlet & Violet Prismatic Evolutions Booster Pack (Random Art) - 10 Cards",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_scarlet___violet_10_destined_rivals_elite_traine": {
-      "name": "Pokemon TCG Scarlet & Violet 10 Destined Rivals Elite Trainer Box",
+    "amazon_pokemon___portfolio_9pkt_mega_evolutions_6__12__launching_no": {
+      "name": "Pokemon - Portfolio 9PKT Mega Evolutions 6 (12) Launching November",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -227,8 +206,8 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_card_game_scarlet___violet_mega_premium_trainer_box_": {
-      "name": "Pokemon Card Game Scarlet & Violet Mega Premium Trainer Box (Japanese)",
+    "amazon_pokemon_tcg_mega_evolutions_6_delta_reign_three_packs": {
+      "name": "Pokemon TCG Mega Evolutions 6 Delta Reign Three Packs",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -241,8 +220,15 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg___100_card_assorted_lot_from_every_series__100_c": {
-      "name": "Pokemon TCG - 100 Card Assorted Lot from Every Series, 100 Cards + 7 Rare Cards (107 Total)",
+    "amazon_pokemon_card_game_scarlet___violet_mega_premium_trainer_box_": {
+      "name": "Pokemon Card Game Scarlet & Violet Mega Premium Trainer Box (Japanese)",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon_tcg_scarlet___violet_10_destined_rivals_elite_traine": {
+      "name": "Pokemon TCG Scarlet & Violet 10 Destined Rivals Elite Trainer Box",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -255,8 +241,36 @@
       "in_stock": true,
       "is_preorder": false
     },
+    "amazon_pokemon_tcg__random_cards_from_every_series__100_cards_in_ea": {
+      "name": "Pokemon TCG: Random Cards from Every Series, 100 Cards in Each Lot Plus 7 Bonus Free Foil Cards",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon_tcg_mega_evolutions_5_pitch_black_three_booster": {
+      "name": "Pokemon TCG Mega Evolutions 5 Pitch Black Three Booster",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
     "amazon_pokemon_tcg_terastal_gathering_csv9_5c_booster_box__chinese_": {
       "name": "Pokemon TCG Terastal Gathering CSV9.5C Booster Box (Chinese) -10 Packs",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon_tcg__japanese_holo_card_lot___1_ultra_rare__20___1_": {
+      "name": "Pokemon TCG: Japanese Holo Card Lot + 1 Ultra Rare (20 + 1)",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon_tcg_first_partner_illustration_collection___series_1": {
+      "name": "Pokemon TCG First Partner Illustration Collection - Series 1",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
