@@ -3,13 +3,6 @@
   "zing": {},
   "toymate": {},
   "amazon": {
-    "amazon_pokemon_tcg___50_card_assorted_lot_from_every_series__50_car": {
-      "name": "Pokemon TCG - 50 Card Assorted Lot from Every Series, 50 Cards + 3 Rare Cards (53 Total)",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
     "amazon_pokemon_card_game_mega_expansion_pack_30th_celebration_box": {
       "name": "Pokemon Card Game MEGA Expansion Pack 30th Celebration Box",
       "price": "Price TBA",
@@ -17,8 +10,8 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_card_game_mega_expansion_pack_storm_emerald_box": {
-      "name": "Pokemon Card Game MEGA Expansion Pack Storm Emerald Box",
+    "amazon_pokemon_tcg___50_card_assorted_lot_from_every_series__50_car": {
+      "name": "Pokemon TCG - 50 Card Assorted Lot from Every Series, 50 Cards + 3 Rare Cards (53 Total)",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -45,13 +38,6 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_50__official_pokemon_cards_collection_with_5_foils_in_any_co": {
-      "name": "50+ Official Pokemon Cards Collection with 5 Foils in Any Combination and at Least 1 Rarity, GX, EX, FA, Tag Team, Or Secret Rare",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
     "amazon_pokemon_tcg_mega_evolutions_6_delta_reign_elite_trainer_box": {
       "name": "Pokemon TCG Mega Evolutions 6 Delta Reign Elite Trainer Box",
       "price": "Price TBA",
@@ -59,15 +45,8 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_card_game_mega_expansion_pack_hadseeker_box": {
-      "name": "Pokemon Card Game MEGA Expansion Pack Hadseeker Box",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
-    "amazon_pokemon_tcg_mega_evolutions_6_delta_reign_boosters": {
-      "name": "Pokemon TCG Mega Evolutions 6 Delta Reign Boosters",
+    "amazon_50__official_pokemon_cards_collection_with_5_foils_in_any_co": {
+      "name": "50+ Official Pokemon Cards Collection with 5 Foils in Any Combination and at Least 1 Rarity, GX, EX, FA, Tag Team, Or Secret Rare",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -80,15 +59,15 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg__random_cards_from_every_series__100_cards_in_ea": {
-      "name": "Pokemon TCG: Random Cards from Every Series, 100 Cards in Each Lot Plus 7 Bonus Free Foil Cards",
+    "amazon_pokemon_tcg_mega_evolutions_4_elite_trainer_box": {
+      "name": "Pokemon TCG Mega Evolutions 4 Elite Trainer Box",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_mega_evolutions_4_elite_trainer_box": {
-      "name": "Pokemon TCG Mega Evolutions 4 Elite Trainer Box",
+    "amazon_pokemon_tcg__random_cards_from_every_series__100_cards_in_ea": {
+      "name": "Pokemon TCG: Random Cards from Every Series, 100 Cards in Each Lot Plus 7 Bonus Free Foil Cards",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -101,13 +80,6 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_me2_5_ascended_heroes_booster_bundle": {
-      "name": "Pokemon TCG ME2.5 Ascended Heroes Booster Bundle",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
     "amazon_pokemon_tcg_30th_celebration_elite_trainer_box": {
       "name": "Pokemon TCG 30th Celebration Elite Trainer Box",
       "price": "Price TBA",
@@ -115,8 +87,8 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_trading_card_game_tcg___mega_evolution__ascended_her": {
-      "name": "Pokemon Trading Card Game TCG - Mega Evolution: Ascended Heroes 10-Card Booster Pack (English)",
+    "amazon_pokemon_tcg_me2_5_ascended_heroes_booster_bundle": {
+      "name": "Pokemon TCG ME2.5 Ascended Heroes Booster Bundle",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -124,6 +96,13 @@
     },
     "amazon_pokemon_tcg_mega_evolutions_5_pitch_black_booster_bundles": {
       "name": "Pokemon TCG Mega Evolutions 5 Pitch Black Booster Bundles",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon_trading_card_game_tcg___mega_evolution__ascended_her": {
+      "name": "Pokemon Trading Card Game TCG - Mega Evolution: Ascended Heroes 10-Card Booster Pack (English)",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -164,16 +143,16 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_5_pokemon_ultra_rare_card_lot___v__gx__ex__assorted_variety_": {
-      "name": "5 Pokemon Ultra Rare Card Lot - V, Gx, ex, Assorted Variety - No Duplicates",
-      "price": "20.",
+    "amazon_pokemon_tcg_scarlet___violet_8_5_prismatic_evolutions_booste": {
+      "name": "Pokemon TCG Scarlet & Violet 8.5 Prismatic Evolutions Booster Bundle",
+      "price": "Price TBA",
       "url": "",
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_scarlet___violet_8_5_prismatic_evolutions_booste": {
-      "name": "Pokemon TCG Scarlet & Violet 8.5 Prismatic Evolutions Booster Bundle",
-      "price": "Price TBA",
+    "amazon_5_pokemon_ultra_rare_card_lot___v__gx__ex__assorted_variety_": {
+      "name": "5 Pokemon Ultra Rare Card Lot - V, Gx, ex, Assorted Variety - No Duplicates",
+      "price": "20.",
       "url": "",
       "in_stock": true,
       "is_preorder": false
@@ -185,15 +164,8 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg_me2_5_ascended_heroes_heavy_hitters": {
-      "name": "Pokemon TCG ME2.5 Ascended Heroes Heavy Hitters",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
-    "amazon_pokemon_tcg__scarlet___violet_prismatic_evolutions_booster_p": {
-      "name": "Pokemon TCG: Scarlet & Violet Prismatic Evolutions Booster Pack (Random Art) - 10 Cards",
+    "amazon_pokemon_card_game_mega_expansion_pack_inferno_x_box": {
+      "name": "Pokemon Card Game MEGA Expansion Pack Inferno X Box",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -213,8 +185,22 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_card_game_mega_expansion_pack_inferno_x_box": {
-      "name": "Pokemon Card Game MEGA Expansion Pack Inferno X Box",
+    "amazon_pokemon_tcg__scarlet___violet_prismatic_evolutions_booster_p": {
+      "name": "Pokemon TCG: Scarlet & Violet Prismatic Evolutions Booster Pack (Random Art) - 10 Cards",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon_tcg_me2_5_ascended_heroes_heavy_hitters": {
+      "name": "Pokemon TCG ME2.5 Ascended Heroes Heavy Hitters",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon___random_jumbo_card_lot___x6__selection_varys__pokem": {
+      "name": "Pokemon - Random Jumbo Card Lot - x6 (Selection Varys) Pokemon V - Vmax - Vstars - V Union",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -227,22 +213,8 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon___random_jumbo_card_lot___x6__selection_varys__pokem": {
-      "name": "Pokemon - Random Jumbo Card Lot - x6 (Selection Varys) Pokemon V - Vmax - Vstars - V Union",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
     "amazon_pokemon_tcg__pok\u00e9mon_day_2026_collection": {
       "name": "Pokemon TCG: Pok\u00e9mon Day 2026 Collection",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
-    "amazon_pokemon_tcg_30th_celebration_ex_box": {
-      "name": "Pokemon TCG 30th Celebration ex Box",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -262,15 +234,8 @@
       "in_stock": true,
       "is_preorder": false
     },
-    "amazon_pokemon_tcg___100_card_lot_rare__com_unc__holo___guaranteed_": {
-      "name": "Pokemon TCG : 100 Card LOT Rare, COM/UNC, Holo & Guaranteed EX, MEGA OR Full Art",
-      "price": "Price TBA",
-      "url": "",
-      "in_stock": true,
-      "is_preorder": false
-    },
-    "amazon_chaos_rising___new_single_pokemon_booster_pack___10_cards___": {
-      "name": "Chaos Rising - New Single Pokemon Booster Pack - 10 Cards - Pack Artwork May Vary",
+    "amazon_pokemon_tcg__mega_charizard_x_ex_ultra_premium_collection": {
+      "name": "Pokemon TCG: Mega Charizard X ex Ultra Premium Collection",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
@@ -278,6 +243,20 @@
     },
     "amazon_pokemon_tcg_mega_evolutions_5_pitch_black_three_booster": {
       "name": "Pokemon TCG Mega Evolutions 5 Pitch Black Three Booster",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon_tcg___100_card_lot_rare__com_unc__holo___guaranteed_": {
+      "name": "Pokemon TCG : 100 Card LOT Rare, COM/UNC, Holo & Guaranteed EX, MEGA OR Full Art",
+      "price": "Price TBA",
+      "url": "",
+      "in_stock": true,
+      "is_preorder": false
+    },
+    "amazon_pokemon_tcg_scarlet___violet_10_destined_rivals_booster_bund": {
+      "name": "Pokemon TCG Scarlet & Violet 10 Destined Rivals Booster Bundle",
       "price": "Price TBA",
       "url": "",
       "in_stock": true,
